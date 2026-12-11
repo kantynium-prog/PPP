@@ -44,4 +44,4 @@ ruff check src tests
 mypy src tests
 ```
 
-[Звіт](report/Lab_05_Sorokovskyi.pdf)
+[Звіт](report/Lab_05_Savluk.pdf)

@@ -8,7 +8,7 @@ version = "0.3.0"
 description = "Ітератори, генератори та потокова обробка даних"
 readme = "README.md"
 requires-python = ">=3.11"
-authors = [{ name = "Сороковський Давид" }]
+authors = [{ name = "Савлук Владислав" }]
 dependencies = []
 
 [project.optional-dependencies]

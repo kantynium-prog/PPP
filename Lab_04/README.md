@@ -34,4 +34,4 @@ mypy src tests
 mypy experiments/type_errors.py
 ```
 
-[Звіт](report/Lab_04_Sorokovskyi.pdf)
+[Звіт](report/Lab_04_Savluk.pdf)

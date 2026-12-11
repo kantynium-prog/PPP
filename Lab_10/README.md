@@ -123,4 +123,4 @@ GitHub Actions виконує ruff, mypy, pytest на Python 3.11–3.13, зби
 Docker image та перевіряє `/health` у контейнері:
 [ci.yml](../.github/workflows/ci.yml).
 
-[Історія змін](CHANGELOG.md) · [Звіт](report/Lab_10_Sorokovskyi.pdf)
+[Історія змін](CHANGELOG.md) · [Звіт](report/Lab_10_Savluk.pdf)

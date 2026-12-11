@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
 license-files = ["LICENSE"]
-authors = [{ name = "Сороковський Давид" }]
+authors = [{ name = "Савлук Владислав" }]
 keywords = ["tasks", "task-manager", "fastapi", "rest-api"]
 classifiers = [
     "Framework :: FastAPI",

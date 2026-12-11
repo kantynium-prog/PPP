@@ -37,4 +37,4 @@ pytest experiments/test_weak.py experiments/test_strong.py
 python -m experiments.flaky
 ```
 
-[Звіт](report/Lab_06_Sorokovskyi.pdf)
+[Звіт](report/Lab_06_Savluk.pdf)
