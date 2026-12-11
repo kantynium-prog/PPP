@@ -1,0 +1,20 @@
+schema_version: 1
+
+input:
+  path: data/tasks.csv
+
+output:
+  path: output/tasks.json
+  errors_path: output/invalid_tasks.csv
+  backup: true
+
+processing:
+  allowed_priorities: [low, medium, high]
+  allowed_statuses: [todo, in_progress, done]
+  skip_invalid: true   # true — tolerant mode, false — strict mode
+
+logging:
+  level: INFO
+  path: logs/application.log
+  max_bytes: 1000000
+  backup_count: 3

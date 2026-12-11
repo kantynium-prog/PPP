@@ -1,0 +1,14 @@
+task_id,title,description,priority,status
+1,Описати вимоги,Зібрати побажання команди,high,done
+2,Створити модель,Клас Task і переліки,high,done
+3,Додати валідацію,Перевірка всіх полів,medium,in_progress
+4,Написати тести,"Сервіси, імпорт, експорт",high,in_progress
+5,Оформити README,,low,todo
+6,Налаштувати CI,ruff і pytest,medium,todo
+7,Підготувати реліз,Версія 1.0,high,todo
+0,Хибний номер,Номер має бути додатним,low,todo
+8,,Завдання без назви,low,todo
+9,Невідомий пріоритет,Такого значення немає в config.yaml,urgent,todo
+10,Невідомий статус,Такого значення немає в config.yaml,low,closed
+дванадцять,Номер словом,Не перетворюється на число,low,todo
+7,Повторний номер,Такий task_id уже був,low,todo
